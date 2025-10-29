@@ -1,4 +1,4 @@
-# 🦠 COVID-19 Data Analysis (EDA Project)
+# COVID-19 Data Analysis (EDA Project)
 
 ## 📊 Overview
 This project performs **Exploratory Data Analysis (EDA)** on a COVID-19 dataset using Python.  
@@ -7,8 +7,8 @@ The goal is to understand data patterns, infection trends, death rates, and reco
 ---
 
 ## 📁 Files Included
-- **`d7e7291e-ae4a-42d0-b5be-a8db6c70e9b3.ipynb`** — Main Jupyter Notebook for analysis  
-- **`7788f3fc-7b1e-4885-b114-9f69343de215.csv`** — COVID-19 dataset used for the analysis  
+- **`notebook80351a38b7.ipynb`** — Main Jupyter Notebook for analysis  
+- **`Latest Covid-19 India Status.csv`** — COVID-19 dataset used for the analysis  
 
 ---
 
